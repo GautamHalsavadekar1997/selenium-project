@@ -57,7 +57,7 @@ public class K2 {
 	    dropdown.click();
 	             
 	    WebElement search = driver.findElement(By.xpath("//input[@id='c3d889fd-f89c-54b3-e438-6a6176ee8dc0_1834874e-56c9-4a69-f688-c44fa3e1fbad']"));
-	    search.sendKeys("NO00000BG510");
+	    search.sendKeys("NO00000BG9TZ");
 	                   
 	    driver.findElement(By.xpath("//img[@id='c3d889fd-f89c-54b3-e438-6a6176ee8dc0_2a4ff02a-4cb7-8c69-5e44-66f99a1c167e_Picture']")).click();
 	                   

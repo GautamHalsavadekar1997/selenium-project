@@ -33,7 +33,7 @@ public class JioAssist {
 	 
 	        // Wait for password field and enter the password
 	        WebElement passwordField = wait.until(ExpectedConditions.visibilityOfElementLocated(By.name("password")));
-	        passwordField.sendKeys("Sush@2000");
+	        passwordField.sendKeys("Susmita@2000");
 	 
 		  
 		 try {
@@ -69,15 +69,15 @@ public class JioAssist {
 		Thread.sleep(3000);
 	      driver.findElement(By.xpath("//div[contains(text(),'Create new')]")).click();
 	      Thread.sleep(2000);
-	      driver.findElement(By.xpath("//*[@id=\"30\"]/div/div[2]/div/div[1]/div/div/div[2]/button/div")).click();
+	      driver.findElement(By.xpath("//button[@aria-label='button']//div[contains(text(),'Service Request')]")).click();
 	      Thread.sleep(2000);
 	      
-	      WebElement search_box3 = driver.findElement(By.xpath("//*[@id=\"main-content\"]/div[2]/section/div[2]/div/div[1]/div/div[1]/div/input"));
+	      WebElement search_box3 = driver.findElement(By.xpath("//input[@placeholder='Smart Tag Code']"));
 	      search_box3.sendKeys("C1213");
 	      Thread.sleep(5000);
 	      driver.findElement(By.xpath("//input[@placeholder='Select Appointment Date']")).click();
 	      Thread.sleep(2000);
-	      driver.findElement(By.xpath("//div[normalize-space()='Jul 30, 2025; 18:00']")).click();
+	      driver.findElement(By.xpath("//tbody/tr[1]/td[1]")).click();
 	      driver.findElement(By.xpath("//div[contains(text(),'Submit')]")).click();
 	      Thread.sleep(2000);
 	      driver.findElement(By.xpath("//div[contains(text(),'Save')]")).click();

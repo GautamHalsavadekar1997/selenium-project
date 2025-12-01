@@ -3,11 +3,11 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="day1.TestNGPractice">
+      <class name="day1.TestNGFirst">
         <methods>
-          <include name="checkTitle"/>
+          <include name="uploadFile"/>
         </methods>
-      </class> <!-- day1.TestNGPractice -->
+      </class> <!-- day1.TestNGFirst -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

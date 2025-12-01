@@ -22,18 +22,12 @@ public class BscTool {
 	    
 	    
 	    driver.findElement(By.id("loginUserName")).sendKeys("Gautam.H");
-		driver.findElement(By.id("loginPassword")).sendKeys("Sush@2000");
+		driver.findElement(By.id("loginPassword")).sendKeys("Susmita@2000");
 		driver.findElement(By.xpath("//*[@id=\"login-form\"]/div[3]/button/span[1]")).click();
 		
-		//Thread.sleep(2000);
-		// WebElement clicabe=  driver.findElement(By.id("fileUpload"));
-		// clicabe.click();
+
 		
-		 //  WebElement uploadInput = driver.findElement(By.id("myFile"));
-		 //  String filePath = Paths.get("\"C:\\Users\\Gautam.H\\Downloads\\BulkSrCreation.csv\"").toString();
-		  // uploadInput.sendKeys(filePath);
-		
-		 try {
+		try {
 	            // Wait for the page to load (replace with WebDriverWait if needed)
 	            Thread.sleep(5000);
 
@@ -56,7 +50,11 @@ public class BscTool {
 	
 			Thread.sleep(2000);
 			driver.findElement(By.xpath("/html/body/app-root/div/app-bulksr-home/div/app-bulksr-form-upload/div/div/div[2]/form/div[3]/button[1]")).click();
-		
+		    Thread.sleep(3000);
+			driver.findElement(By.xpath("//button[normalize-space()='Refresh']")).click();
+			
+			Thread.sleep(2000);
+			driver.findElement(By.xpath("//button[normalize-space()='Refresh']")).click();
 		}
 	}
 

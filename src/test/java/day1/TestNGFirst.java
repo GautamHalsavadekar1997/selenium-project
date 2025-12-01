@@ -25,7 +25,7 @@ public class TestNGFirst {
 	@Test
 	public void userLogin() {
 	    driver.findElement(By.id("loginUserName")).sendKeys("Gautam.H");
-		driver.findElement(By.id("loginPassword")).sendKeys("Sush@2000");
+		driver.findElement(By.id("loginPassword")).sendKeys("Susmita@2000");
 		driver.findElement(By.xpath("//*[@id=\"login-form\"]/div[3]/button/span[1]")).click();
 		System.out.println("User is login sussefully!");
 	}
